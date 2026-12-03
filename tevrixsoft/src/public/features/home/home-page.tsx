@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import RoiCalculator from "@/app/components/roi-calculator";
+import RoiCalculator from "@/public/features/roi-calculator/roi-calculator";
 
 const services = [
   {
